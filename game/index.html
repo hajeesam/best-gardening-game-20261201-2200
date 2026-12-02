@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mira's Harvest — a gardening game</title>
+<title>Mira's Harvest — a garden against the clock</title>
 <style>
-  html, body { margin: 0; height: 100%; overflow: hidden; background: #2c3a2e; }
-  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
-  /* Read aloud, never shown: the status line screen readers announce. */
-  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  html, body { margin: 0; padding: 0; background: #e9e2cf; }
+  body { display: flex; align-items: flex-start; justify-content: center; min-height: 100vh; }
+  canvas { display: block; width: min(1280px, 100vw); height: auto; background: #f4efe2; }
+  noscript p { font: 16px Georgia, serif; color: #333; padding: 2em; }
 </style>
 </head>
 <body>
-<canvas id="game" aria-label="Mira's Harvest: plant seeds, water the beds, guard the crops and grow the Golden Pumpkin for the Harvest Festival"></canvas>
-<p id="status" role="status" aria-live="polite"></p>
-<script type="module" src="./src/boot.js"></script>
+<canvas id="garden" width="1280" height="720"></canvas>
+<noscript><p>Mira's Harvest needs JavaScript to play.</p></noscript>
+<script type="module" src="./src/main.js"></script>
 </body>
 </html>

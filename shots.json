@@ -1,1 +1,1 @@
-[{"name":"1-spring.jpg","query":"?shot=spring&seed=7"},{"name":"2-summer.jpg","query":"?shot=summer&seed=7"},{"name":"3-autumn.jpg","query":"?shot=autumn&seed=7"},{"name":"4-festival.jpg","query":"?shot=festival&seed=7"}]
+{"height":720,"seed":7,"shots":[{"file":"1-spring.jpg","name":"spring","url":"?shot=spring&seed=7"},{"file":"2-summer.jpg","name":"summer","url":"?shot=summer&seed=7"},{"file":"3-autumn.jpg","name":"autumn","url":"?shot=autumn&seed=7"},{"file":"4-festival.jpg","name":"festival","url":"?shot=festival&seed=7"}],"width":1280}
